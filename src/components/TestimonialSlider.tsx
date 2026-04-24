@@ -31,9 +31,9 @@ export default function TestimonialSlider() {
 
   return (
     <section className="w-full py-32 px-8 bg-[#f5efe9]/60 backdrop-blur-md text-charcoal flex flex-col items-center justify-center relative overflow-hidden">
-      <div className="absolute top-1/2 left-4 md:left-16 -translate-y-1/2 cursor-pointer z-10 p-2 hover:bg-black/5 rounded-full transition-colors" onClick={prev}>
+      <button aria-label="Depoimento anterior" className="absolute top-1/2 left-4 md:left-16 -translate-y-1/2 cursor-pointer z-10 p-2 hover:bg-black/5 rounded-full transition-colors" onClick={prev}>
         <ChevronLeft className="w-8 h-8 text-charcoal/50 hover:text-charcoal transition-colors" />
-      </div>
+      </button>
       
       <div className="max-w-4xl w-full text-center px-8 md:px-12">
         <h2 className="font-script text-gold-light text-2xl md:text-3xl mb-8">O que Dizem Nossos Alunos</h2>
@@ -61,6 +61,7 @@ export default function TestimonialSlider() {
         <div className="flex gap-2 justify-center mt-8">
           {testimonials.map((_, idx) => (
             <button 
+              aria-label={`Ir para depoimento ${idx + 1}`}
               key={idx}
               onClick={() => setCurrentIndex(idx)}
               className={clsx(
@@ -72,9 +73,9 @@ export default function TestimonialSlider() {
         </div>
       </div>
 
-      <div className="absolute top-1/2 right-4 md:right-16 -translate-y-1/2 cursor-pointer z-10 p-2 hover:bg-black/5 rounded-full transition-colors" onClick={next}>
+      <button aria-label="Próximo depoimento" className="absolute top-1/2 right-4 md:right-16 -translate-y-1/2 cursor-pointer z-10 p-2 hover:bg-black/5 rounded-full transition-colors" onClick={next}>
         <ChevronRight className="w-8 h-8 text-charcoal/50 hover:text-charcoal transition-colors" />
-      </div>
+      </button>
     </section>
   );
 }

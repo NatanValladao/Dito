@@ -40,7 +40,7 @@ export default function Navigation() {
         )}
       >
         <div className="flex items-center gap-4 pointer-events-auto">
-          <button className="p-2 hover:bg-black/10 rounded-full transition-colors" onClick={() => setMobileMenuOpen(true)}>
+          <button aria-label="Abrir menu" className="p-2 hover:bg-black/10 rounded-full transition-colors" onClick={() => setMobileMenuOpen(true)}>
             <Menu className={clsx("w-6 h-6", isScrolled ? "text-charcoal" : "text-ivory")} />
           </button>
         </div>

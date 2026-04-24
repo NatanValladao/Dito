@@ -69,7 +69,7 @@ export default function Home() {
                 {/* Absolute margins are immune to GSAP transform overrides, guaranteeing a perfectly centered zoom-out mask scale */}
                 <Scrollytelling.Animation tween={{ start: 0, end: 6, to: { scale: 1, opacity: 1 } }}>
                   <div className="absolute top-1/2 left-1/2 w-[400vw] h-[400vh] pointer-events-none origin-center" style={{ marginLeft: "-200vw", marginTop: "-200vh", transform: "scale(15)", opacity: 0 }}>
-                    <svg className="w-full h-full" preserveAspectRatio="xMidYMid slice" viewBox="0 0 4000 4000">
+                    <svg aria-hidden="true" role="presentation" className="w-full h-full" preserveAspectRatio="xMidYMid slice" viewBox="0 0 4000 4000">
                       <defs>
                         <mask id="heroTextMask">
                           <rect width="100%" height="100%" fill="white" />
