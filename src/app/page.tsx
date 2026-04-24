@@ -45,7 +45,8 @@ export default function Home() {
                 {/* 1. Background video shrinks slightly */}
                 <Scrollytelling.Animation tween={{ start: 0, end: 6, to: { scale: 1 } }}>
                   <video 
-                    src="/Hero.mp4" 
+                    src="https://res.cloudinary.com/dbe2dazyf/video/upload/q_auto/f_auto/v1776989862/Hero_dtit12.mp4"
+                    poster="https://res.cloudinary.com/dbe2dazyf/video/upload/q_auto/f_auto/v1776989862/Hero_dtit12.jpg"
                     autoPlay loop muted playsInline 
                     className="absolute inset-0 w-full h-full object-cover pointer-events-none"
                     style={{ transform: "scale(1.15)" }}

@@ -27,8 +27,29 @@ const rawgly = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Codex Fluency | Premium English Courses",
-  description: "Old School Values, New School Thinking. Elevate your English with Codex Fluency.",
+  title: "CODEX | English Strategy & Practice",
+  description: "Treinamento especializado em conversação e estratégia de fluência em Cordeiro/RJ. Consultoria de idioma completa do Básico (A1) ao Avançado (C2).",
+  keywords: ["inglês", "fluência", "curso de inglês Cordeiro RJ", "consultoria de idioma", "business english", "A1 ao C2", "Codex Fluency"],
+  openGraph: {
+    title: "CODEX | English Strategy & Practice",
+    description: "Treinamento especializado em conversação e estratégia de fluência.",
+    url: "https://natanvalladao.com.br",
+    siteName: "Codex Fluency",
+    images: [
+      {
+        url: "https://res.cloudinary.com/dbe2dazyf/image/upload/q_auto/f_auto/v1776989862/Hero_dtit12.jpg",
+        width: 1200,
+        height: 630,
+      }
+    ],
+    locale: "pt_BR",
+    type: "website",
+  },
+  manifest: "/manifest.json",
+};
+
+export const viewport = {
+  themeColor: "#1a1a1a",
 };
 
 export default function RootLayout({
