@@ -17,9 +17,9 @@ const testimonials = [
     role: "Graduando de Matemática UFF"
   },
   {
-    quote: "A tutoria sob medida em sua melhor forma. Eles entendem que a verdadeira fluência tem a ver com nuances, cultura e compreensão profunda.",
-    author: "James T.",
-    role: "Diplomata Internacional"
+    quote: "A Codex Fluency ajudou muito na minha pronúncia. Sempre tive dificuldade.",
+    author: "Bernardo N.",
+    role: "Engenheiro da Computação"
   }
 ];
 
