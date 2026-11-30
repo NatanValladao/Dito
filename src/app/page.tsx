@@ -1,155 +1,414 @@
-"use client";
+import clsx from "clsx";
+import { ActionButton } from "@/components/ActionButton";
+import { FloatingNav } from "@/components/FloatingNav";
+import { HeroFloatCards } from "@/components/HeroFloatCards";
+import { HeroTitle } from "@/components/HeroTitle";
+import { DitoMark } from "@/components/Icons";
+import { MentorClock } from "@/components/MentorClock";
+import { MethodDeck } from "@/components/MethodDeck";
+import { Reveal } from "@/components/Reveal";
+import { SheetSection } from "@/components/SheetSection";
+import { ShowcaseSection } from "@/components/ShowcaseSection";
+import { SplashScreen } from "@/components/SplashScreen";
+import {
+  HERO_FLOAT_CARDS,
+  INITIAL_CALL_STEPS,
+  INTRO_COPY,
+  MENTOR_COPY,
+  METHOD_STEPS,
+  NAV_LINKS,
+  PRICING_TIERS,
+  SITE,
+  TESTIMONIALS,
+  WHATSAPP_LINKS,
+} from "@/lib/content";
 
-
-import * as Scrollytelling from "@bsmnt/scrollytelling";
-import Navigation from "@/components/Navigation";
-import Footer from "@/components/Footer";
-import InquiryForm from "@/components/InquiryForm";
-import TestimonialSlider from "@/components/TestimonialSlider";
-
-const services = [
-  { 
-    title: "Conversação Especializada", 
-    desc: "Vá além da gramática passiva. Nosso foco é o treinamento intensivo em oratória, garantindo que você desenvolva fluência, estratégia e uma fala assertiva." 
-  },
-  { 
-    title: "Desenvolvimento de Carreira", 
-    desc: "Inglês voltado para resultados reais: prepare-se para impactar em entrevistas, liderar reuniões e destacar-se no exigente ambiente corporativo." 
-  },
-  { 
-    title: "Suporte Acadêmico", 
-    desc: "Um plano de desenvolvimento completo do Básico (A1) ao Avançado (C2). Complementamos a teoria escolar com prática real e fluência para todas as idades." 
-  },
-  { 
-    title: "Consultoria de Idioma", 
-    desc: "Presencialmente em Cordeiro/RJ ou online para todo o Brasil. Agende sua diagnose conosco e descubra como iniciar o seu protocolo definitivo de fluência." 
-  }
-];
-
-export default function Home() {
+export default function HomePage() {
   return (
-    <Scrollytelling.Root scrub={1}>
-      <main className="w-full bg-charcoal text-ivory relative selection:bg-gold selection:text-charcoal font-sans">
-        <Navigation />
+    <div id="dito-page-root" className="relative min-h-screen bg-paper text-ink">
+      <SplashScreen />
+      <FloatingNav />
 
-        {/* 500vh deep scroll space for our entire theatrical sequence */}
-        <div className="relative w-full h-[500vh]">
-          
-          {/* Main Sticky Canvas */}
-          <div className="sticky top-0 w-full h-screen overflow-hidden">
-            
-            {/* SCENE 1: Cinematic Typographic Video Mask */}
-            <Scrollytelling.Animation tween={{ start: 6, end: 9, to: { opacity: 0, y: -50 } }}>
-              <div className="absolute inset-0 w-full h-full flex items-center justify-center bg-transparent overflow-hidden origin-center">
-                
-                {/* 1. Background video shrinks slightly */}
-                <Scrollytelling.Animation tween={{ start: 0, end: 6, to: { scale: 1 } }}>
-                  <video 
-                    src="https://res.cloudinary.com/dbe2dazyf/video/upload/q_auto/f_auto/v1776989862/Hero_dtit12.mp4"
-                    poster="https://res.cloudinary.com/dbe2dazyf/video/upload/q_auto/f_auto/v1776989862/Hero_dtit12.jpg"
-                    autoPlay loop muted playsInline 
-                    className="absolute inset-0 w-full h-full object-cover pointer-events-none"
-                    style={{ transform: "scale(1.15)" }}
+      <main>
+        {/* 1. HERO — Sticky warm linen canvas framed by perimeter artifact cards */}
+        <section
+          id="inicio"
+          aria-labelledby="hero-heading"
+          className="relative lg:sticky lg:top-0 z-0 flex min-h-[100svh] items-center justify-center overflow-hidden bg-paper px-5 pt-28 pb-20 sm:px-10"
+        >
+          {/* Desktop floating perimeter context cards */}
+          <HeroFloatCards cards={HERO_FLOAT_CARDS} />
+
+          {/* Centered Hero Thesis & Primary Action (naked H1 — zero eyebrow above heading) */}
+          <HeroTitle />
+        </section>
+
+        {/* 2. OVERLAPPING INTRO SHEET — Asymmetric editorial layout */}
+        <SheetSection
+          id="intro"
+          ariaLabelledBy="intro-heading"
+          className="relative z-10 -mt-8 rounded-t-[24px] sm:rounded-t-[32px] rounded-b-[24px] sm:rounded-b-[32px] bg-sheet px-6 py-20 sm:px-14 lg:px-28 lg:py-28 will-change-transform origin-top"
+        >
+          <div className="mx-auto max-w-[1200px]">
+            <Reveal>
+              <h2
+                id="intro-heading"
+                className="max-w-[23ch] font-display text-[clamp(2.85rem,5.2vw,4.6rem)] font-bold leading-[0.94] tracking-[-0.03em] text-ink text-balance"
+              >
+                {INTRO_COPY.headingStart}{" "}
+                <span className="font-serif font-normal text-muted-serif underline decoration-border-subtle decoration-2 underline-offset-[0.14em] tracking-[-0.01em]">
+                  {INTRO_COPY.headingAccent}
+                </span>
+              </h2>
+            </Reveal>
+
+            <Reveal delay={0.09} className="mt-12 lg:mt-16 flex justify-end">
+              <div className="w-full max-w-[540px]">
+                <p className="text-[17px] sm:text-[18px] leading-[1.65] text-ink-secondary">
+                  {INTRO_COPY.body}
+                </p>
+                <div className="mt-7">
+                  <ActionButton href="#planos" label={INTRO_COPY.cta} variant="sweep" />
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </SheetSection>
+
+        {/* 3. PINNED DARK PETROL-INK SHOWCASE */}
+        <ShowcaseSection />
+
+        {/* 4. 3 COLOR-CODED STACKING METHOD CARDS */}
+        <section
+          id="metodo"
+          aria-labelledby="metodo-heading"
+          className="relative z-10 -mt-6 rounded-t-[24px] sm:rounded-t-[32px] bg-paper px-5 py-24 sm:px-12 lg:px-24 lg:py-28"
+        >
+          <div className="mx-auto max-w-[1160px]">
+            <Reveal className="mx-auto max-w-[920px] text-center">
+              <h2
+                id="metodo-heading"
+                className="font-display text-[clamp(3rem,5.4vw,4.75rem)] font-bold leading-[0.94] tracking-[-0.03em] text-ink text-balance"
+              >
+                Como funciona{" "}
+                <span className="font-serif font-normal text-muted-serif tracking-[-0.01em]">
+                  toda semana
+                </span>
+              </h2>
+              <p className="mx-auto mt-4 max-w-[54ch] text-[17px] leading-[1.55] text-ink-secondary">
+                Cada semana gira em torno do que você precisa falar, defender ou escrever em inglês.
+              </p>
+            </Reveal>
+
+            <MethodDeck steps={METHOD_STEPS} />
+          </div>
+        </section>
+
+        {/* 5. TRANSPARENT TWO-TIER PRICING SHEET */}
+        <SheetSection
+          id="planos"
+          ariaLabelledBy="planos-heading"
+          className="relative z-20 rounded-[24px] sm:rounded-[32px] bg-sheet px-5 py-24 sm:px-12 lg:px-24 lg:py-28 will-change-transform origin-top"
+        >
+          <div className="mx-auto max-w-[1160px]">
+            <Reveal className="mx-auto max-w-[920px] text-center">
+              <h2
+                id="planos-heading"
+                className="font-display text-[clamp(3rem,5.4vw,4.75rem)] font-bold leading-[0.94] tracking-[-0.03em] text-ink text-balance"
+              >
+                Dois planos,{" "}
+                <span className="font-serif font-normal text-muted-serif tracking-[-0.01em]">
+                  sem fidelidade.
+                </span>
+              </h2>
+              <p className="mx-auto mt-4 max-w-[58ch] text-[17px] leading-[1.55] text-ink-secondary">
+                Mensalidade renovada mês a mês. Você testa o formato primeiro numa conversa gratuita
+                de 25 a 30 minutos no Google Meet.
+              </p>
+            </Reveal>
+
+            <div className="mt-14 grid grid-cols-1 gap-7 lg:grid-cols-2">
+              {/* Left Anchor: Plano Completo (R$ 600) */}
+              <Reveal delay={0} className="flex">
+                <article className="dito-card-lift flex w-full flex-col justify-between gap-8 rounded-[24px] bg-dark p-7 sm:p-10 text-on-dark shadow-[0_20px_50px_rgba(15,23,26,0.16)]">
+                  <div>
+                    <div className="flex flex-wrap items-center justify-between gap-3">
+                      <h3 className="font-display text-[36px] font-bold leading-none tracking-[-0.02em]">
+                        {PRICING_TIERS.completo.name}
+                      </h3>
+                      <span className="rounded-full bg-jade px-3.5 py-1.5 font-display text-[12px] font-bold uppercase tracking-[0.05em] text-ink">
+                        {PRICING_TIERS.completo.badge}
+                      </span>
+                    </div>
+
+                    <div className="mt-6 flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                      <span className="whitespace-nowrap shrink-0 font-display text-[56px] sm:text-[72px] font-bold leading-[0.9] tracking-[-0.03em] tabular-nums">
+                        {PRICING_TIERS.completo.priceFormatted}
+                      </span>
+                      <span className="text-[15px] sm:text-[16px] text-on-dark-muted">
+                        {PRICING_TIERS.completo.cadence}
+                      </span>
+                    </div>
+
+                    <p className="mt-5 font-serif text-[25px] leading-[1.2] text-on-dark-muted">
+                      {PRICING_TIERS.completo.audience}
+                    </p>
+
+                    <ul className="mt-7 space-y-3 border-t border-on-dark/12 pt-6">
+                      {PRICING_TIERS.completo.items.map((item) => (
+                        <li key={item.text} className="flex items-start gap-3 text-[16px] leading-[1.5]">
+                          <span
+                            className="mt-0.5 font-display text-[18px] font-bold leading-none text-jade"
+                            aria-hidden="true"
+                          >
+                            +
+                          </span>
+                          <span>{item.text}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div>
+                    <ActionButton
+                      href={PRICING_TIERS.completo.href}
+                      label={PRICING_TIERS.completo.cta}
+                      variant="jade"
+                      external
+                    />
+                  </div>
+                </article>
+              </Reveal>
+
+              {/* Right Option: Plano Essencial (R$ 350) */}
+              <Reveal delay={0.09} className="flex">
+                <article className="dito-card-lift flex w-full flex-col justify-between gap-8 rounded-[24px] border border-border-subtle bg-paper p-7 sm:p-10 text-ink">
+                  <div>
+                    <h3 className="font-display text-[36px] font-bold leading-none tracking-[-0.02em]">
+                      {PRICING_TIERS.essencial.name}
+                    </h3>
+
+                    <div className="mt-6 flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                      <span className="whitespace-nowrap shrink-0 font-display text-[56px] sm:text-[72px] font-bold leading-[0.9] tracking-[-0.03em] tabular-nums">
+                        {PRICING_TIERS.essencial.priceFormatted}
+                      </span>
+                      <span className="text-[15px] sm:text-[16px] text-ink-secondary">
+                        {PRICING_TIERS.essencial.cadence}
+                      </span>
+                    </div>
+
+                    <p className="mt-5 font-serif text-[25px] leading-[1.2] text-muted-serif">
+                      {PRICING_TIERS.essencial.audience}
+                    </p>
+
+                    <ul className="mt-7 space-y-3 border-t border-border-subtle pt-6">
+                      {PRICING_TIERS.essencial.items.map((item) => (
+                        <li
+                          key={item.text}
+                          className={clsx(
+                            "flex items-start gap-3 text-[16px] leading-[1.5]",
+                            item.included ? "text-ink" : "text-ink-secondary"
+                          )}
+                        >
+                          <span
+                            className={clsx(
+                              "mt-0.5 font-display text-[18px] font-bold leading-none",
+                              item.included ? "text-ink" : "text-muted-serif"
+                            )}
+                            aria-hidden="true"
+                          >
+                            {item.included ? "+" : "–"}
+                          </span>
+                          <span>{item.text}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div>
+                    <ActionButton
+                      href={PRICING_TIERS.essencial.href}
+                      label={PRICING_TIERS.essencial.cta}
+                      variant="sweep"
+                      external
+                    />
+                  </div>
+                </article>
+              </Reveal>
+            </div>
+
+            {/* First-step friction remover */}
+            <Reveal delay={0.14}>
+              <div className="mt-8 flex flex-col gap-3 rounded-[18px] bg-stone px-6 py-5 lg:flex-row lg:items-center lg:justify-between">
+                <p className="font-display text-[16px] font-bold uppercase tracking-[0.03em] text-ink">
+                  Como é a conversa inicial (25–30 min · gratuita):
+                </p>
+                <div className="flex flex-wrap gap-x-5 gap-y-1.5 text-[15px] font-medium text-ink-secondary">
+                  {INITIAL_CALL_STEPS.map((step) => (
+                    <span key={step}>{step}</span>
+                  ))}
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </SheetSection>
+
+        {/* 6. VERIFIED STUDENT TESTIMONIALS */}
+        <section
+          id="depoimentos"
+          aria-labelledby="depoimentos-heading"
+          className="relative z-20 bg-paper px-5 py-24 sm:px-12 lg:px-24"
+        >
+          <div className="mx-auto max-w-[1160px]">
+            <Reveal>
+              <h2
+                id="depoimentos-heading"
+                className="font-display text-[clamp(2.85rem,5vw,4.5rem)] font-bold leading-[0.94] tracking-[-0.03em] text-ink"
+              >
+                Quem já passou{" "}
+                <span className="font-serif font-normal text-muted-serif tracking-[-0.01em]">
+                  pelas aulas
+                </span>
+              </h2>
+            </Reveal>
+
+            <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
+              {TESTIMONIALS.map((item, index) => (
+                <Reveal
+                  key={item.author}
+                  delay={index === 0 ? 0 : index === 1 ? 0.09 : 0.15}
+                  className="flex"
+                >
+                  <figure className="dito-card-lift flex w-full flex-col justify-between gap-7 rounded-[22px] border border-border-subtle bg-sheet p-7 sm:p-8">
+                    <div>
+                      <span className="inline-block rounded-md bg-paper px-2.5 py-1 font-display text-[12px] font-bold uppercase tracking-[0.04em] text-ink">
+                        {item.tag}
+                      </span>
+                      <blockquote className="mt-5 font-serif text-[24px] sm:text-[26px] leading-[1.28] text-ink">
+                        “{item.quote}”
+                      </blockquote>
+                    </div>
+
+                    <figcaption className="border-t border-border-subtle pt-4">
+                      <p className="text-[15px] font-bold text-ink">{item.author}</p>
+                      <p className="text-[13px] text-ink-secondary">{item.role}</p>
+                    </figcaption>
+                  </figure>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      </main>
+
+      {/* 7. SPLIT MENTOR & CONTACT FOOTER */}
+      <SheetSection
+        as="footer"
+        id="contato"
+        className="relative z-20 rounded-t-[24px] sm:rounded-t-[32px] bg-sheet px-5 pt-16 pb-12 sm:px-12 lg:px-16 lg:pt-20 will-change-transform origin-top"
+      >
+        <div className="mx-auto max-w-[1280px]">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1.65fr_1fr]">
+            {/* Left Dark Mentor Card */}
+            <Reveal className="flex">
+              <div className="grid w-full grid-cols-1 items-center gap-7 rounded-[24px] bg-dark p-6 sm:p-8 md:grid-cols-[230px_1fr] lg:p-9 text-on-dark">
+                <div className="overflow-hidden rounded-[18px] bg-stone/10">
+                  <img
+                    src="/images/natan-portrait.jpg"
+                    alt="Retrato de Natan Valladão, professor de inglês da Dito"
+                    width={500}
+                    height={620}
+                    className="aspect-[4/4.6] w-full object-cover object-top"
                   />
-                </Scrollytelling.Animation>
+                </div>
 
-                {/* 2. Classic Text that fades out as the mask comes in */}
-                <Scrollytelling.Animation tween={{ start: 0, end: 6, to: { opacity: 0, scale: 0.8 } }}>
-                  <div className="absolute inset-0 w-full h-full z-10 flex flex-col items-center justify-center text-center px-4 pointer-events-none">
-                    <h1 className="font-rawgly text-5xl sm:text-6xl md:text-7xl lg:text-[7rem] leading-none text-balance tracking-tighter py-4 text-ivory drop-shadow-xl z-20">
-                      CODEX FLUENCY
-                    </h1>
-                    <h2 className="font-serif text-ivory text-xl md:text-2xl tracking-widest uppercase -mt-4">
-                      Valores Clássicos, Pensamentos Modernos
-                    </h2>
+                <div className="flex flex-col gap-4">
+                  <h2 className="font-display text-[clamp(2.5rem,4vw,3.35rem)] font-bold leading-[0.94] tracking-[-0.03em] text-on-dark">
+                    {MENTOR_COPY.headingStart}{" "}
+                    <span className="font-serif font-normal text-warm-stone tracking-[-0.01em]">
+                      {MENTOR_COPY.headingAccent}
+                    </span>
+                  </h2>
+
+                  <p className="text-[15px] sm:text-[16px] leading-[1.6] text-on-dark-muted">
+                    {MENTOR_COPY.bio}
+                  </p>
+
+                  <div className="pt-1">
+                    <ActionButton
+                      href={WHATSAPP_LINKS.direct}
+                      label="Chamar no WhatsApp"
+                      variant="jade"
+                      external
+                    />
                   </div>
-                </Scrollytelling.Animation>
 
-                {/* 3. Massive SVG Mask Scales Down AND Fades In! */}
-                {/* Absolute margins are immune to GSAP transform overrides, guaranteeing a perfectly centered zoom-out mask scale */}
-                <Scrollytelling.Animation tween={{ start: 0, end: 6, to: { scale: 1, opacity: 1 } }}>
-                  <div className="absolute top-1/2 left-1/2 w-[400vw] h-[400vh] pointer-events-none origin-center" style={{ marginLeft: "-200vw", marginTop: "-200vh", transform: "scale(15)", opacity: 0 }}>
-                    <svg aria-hidden="true" role="presentation" className="w-full h-full" preserveAspectRatio="xMidYMid slice" viewBox="0 0 4000 4000">
-                      <defs>
-                        <mask id="heroTextMask">
-                          <rect width="100%" height="100%" fill="white" />
-                          <g textAnchor="middle" fill="black">
-                            <text x="50%" y="49.4%" dominantBaseline="central" fontSize="70" fontWeight="900" style={{ fontFamily: "var(--font-sans)" }} letterSpacing="-0.03em">
-                              CODEX
-                            </text>
-                            <text x="50%" y="50.6%" dominantBaseline="central" fontSize="70" fontWeight="900" style={{ fontFamily: "var(--font-sans)" }} letterSpacing="-0.03em">
-                              FLUENCY
-                            </text>
-                          </g>
-                        </mask>
-                      </defs>
-                      <rect width="100%" height="100%" fill="#1a1a1a" mask="url(#heroTextMask)" />
-                    </svg>
+                  <div className="flex flex-wrap gap-x-6 gap-y-2 pt-1 text-[14px] font-medium text-on-dark">
+                    <a
+                      href={`mailto:${SITE.email}`}
+                      className="underline decoration-on-dark/40 hover:decoration-jade"
+                    >
+                      {SITE.email}
+                    </a>
+                    <a
+                      href={WHATSAPP_LINKS.direct}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline decoration-on-dark/40 hover:decoration-jade"
+                    >
+                      {SITE.phoneDisplay}
+                    </a>
                   </div>
-                </Scrollytelling.Animation>
-                
+                </div>
               </div>
-            </Scrollytelling.Animation>
+            </Reveal>
 
-            {/* SCENE 2: The Maestro Narrative */}
-            <Scrollytelling.Animation
-              tween={[
-                { start: 10, end: 15, to: { opacity: 1, y: 0 } },
-                { start: 25, end: 32, to: { opacity: 0, scale: 1.1 } }
-              ]}
-            >
-              <div className="absolute inset-0 flex items-center justify-center px-8 opacity-0 translate-y-[100px] pointer-events-none">
-                <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl max-w-4xl leading-snug">
-                  A fluência não é apenas falar. <br />
-                  <span className="text-gold-light">É sobre nuances, influência e compreensão profunda.</span>
-                </h2>
+            {/* Right Warm Stone Location & Live Clock Card */}
+            <Reveal delay={0.09} className="flex">
+              <div className="flex w-full flex-col justify-between gap-8 rounded-[24px] bg-stone p-7 sm:p-9 text-ink">
+                <div>
+                  <MentorClock />
+                  <p className="mt-3 text-[15px] font-medium text-ink">{SITE.location}</p>
+                </div>
+
+                <div className="border-t border-border-subtle pt-5">
+                  <h3 className="font-display text-[20px] font-bold tracking-[-0.01em] text-ink">
+                    {MENTOR_COPY.availabilityTitle}
+                  </h3>
+                  <p className="mt-1.5 text-[14px] leading-[1.55] text-ink-secondary">
+                    {MENTOR_COPY.availabilityBody}
+                  </p>
+                </div>
               </div>
-            </Scrollytelling.Animation>
+            </Reveal>
+          </div>
 
-            {/* SCENE 3: The Grand Corridor (400vw Horizontal Scrub) */}
-            <Scrollytelling.Animation
-              tween={[
-                { start: 30, end: 35, to: { autoAlpha: 1 } },
-                { start: 35, end: 60, to: { xPercent: -75 } },
-                { start: 61, end: 65, to: { autoAlpha: 0 } }
-              ]}
-            >
-              <div className="absolute top-0 left-0 h-screen w-[400vw] flex flex-row pointer-events-none invisible opacity-0">
-                
-                {/* The 4 Rooms (Content + Numerals) */}
-                {services.map((service, idx) => (
-                  <div key={idx} className="w-[100vw] shrink-0 h-screen relative flex items-center justify-center pointer-events-auto overflow-hidden">
-                    
-                    {/* Deep Parallax Background Numeral locked to right side of each room */}
-                    <div className="absolute inset-0 flex items-center justify-end pr-[5vw] lg:pr-[15vw] pointer-events-none">
-                      <Scrollytelling.Animation tween={[{ start: 35, end: 60, to: { x: "-10vw" } }]}>
-                        <div className="text-gold-light/30 font-script text-[45vw] leading-none select-none translate-x-[5vw]">
-                          {['I', 'II', 'III', 'IV'][idx]}
-                        </div>
-                      </Scrollytelling.Animation>
-                    </div>
+          {/* Bottom Bar */}
+          <div className="mt-12 flex flex-col gap-6 border-t border-border-subtle pt-8 md:flex-row md:items-center md:justify-between">
+            <a href="#inicio" className="flex items-center gap-2.5 text-ink">
+              <DitoMark className="h-7 w-7" />
+              <span className="font-display text-[32px] font-bold leading-none tracking-[-0.03em]">
+                dito
+              </span>
+              <span className="font-serif text-[21px] text-muted-serif">
+                · {SITE.byline}
+              </span>
+            </a>
 
-                    <div className="relative w-[80vw] lg:w-[60vw] pr-[15vw] lg:pr-[25vw] text-left">
-                      <h3 className="font-serif text-5xl md:text-7xl lg:text-8xl mb-8 text-gold">{service.title}</h3>
-                      <p className="font-sans text-xl md:text-2xl lg:text-3xl text-white mix-blend-difference leading-relaxed">
-                        {service.desc}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </Scrollytelling.Animation>
+            <nav aria-label="Links do rodapé" className="flex flex-wrap gap-x-6 gap-y-2 text-[14px] font-medium text-ink-secondary">
+              {NAV_LINKS.map((link) => (
+                <a key={link.href} href={link.href} className="hover:text-ink transition-colors">
+                  {link.label}
+                </a>
+              ))}
+            </nav>
 
+            <p className="text-[13px] text-ink-secondary">
+              © 2026 Dito · natanvalladao.com.br
+            </p>
           </div>
         </div>
-
-        {/* Normal flow content - After Scrollytelling Space */}
-        <div className="w-full flex-col min-h-screen relative z-10 bg-ivory">
-          <TestimonialSlider />
-          <InquiryForm />
-          <Footer />
-        </div>
-      </main>
-    </Scrollytelling.Root>
+      </SheetSection>
+    </div>
   );
 }

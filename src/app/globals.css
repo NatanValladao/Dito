@@ -1,27 +1,179 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans);
-  --font-serif: var(--font-serif);
-  --font-script: var(--font-script);
-  --font-rawgly: var(--font-rawgly);
-  --color-ivory: #fdf7f2;
-  --color-charcoal: #1a1a1a;
-  --color-gold: #c39d63;
-  --color-gold-hover: #d4b581;
+  --color-paper: #f4efe6;
+  --color-sheet: #faf7f2;
+  --color-card: #fffdf9;
+  --color-stone: #eae4d8;
+  --color-dark: #0f171a;
+  --color-ink: #0f171a;
+  --color-ink-secondary: #3d4649;
+  --color-muted-serif: #777368;
+  --color-warm-stone: #8e8a7f;
+  --color-on-dark: #faf7f2;
+  --color-on-dark-muted: #9ba8ac;
+  --color-jade: #3dbe8b;
+  --color-ochre: #f4c653;
+  --color-coral: #f27d63;
+  --color-border-subtle: #ddd6c9;
+
+  --font-display: var(--font-archivo-narrow), sans-serif;
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-sans: var(--font-hanken-grotesk), system-ui, sans-serif;
 }
 
-
 :root {
-  --background: #fdf7f2;
-  --foreground: #1a1a1a;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+html {
+  background-color: #f4efe6;
+  color: #0f171a;
+  scroll-behavior: auto;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  background-color: #f4efe6;
+  color: #0f171a;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
 }
 
+::selection {
+  background-color: #3dbe8b;
+  color: #0f171a;
+}
+
+:focus-visible {
+  outline: 2px solid #3dbe8b;
+  outline-offset: 3px;
+}
+
+a {
+  text-underline-offset: 0.16em;
+  text-decoration-thickness: 1.5px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom warm editorial scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4efe6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7bfb1;
+  border-radius: 999px;
+  border: 2px solid #f4efe6;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9e9688;
+}
+
+/* Tactile press feedback on all interactive buttons/links */
+.dito-press {
+  transition: transform 140ms var(--ease-out), background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.dito-press:active {
+  transform: scale(0.96);
+}
+
+/* Mandelo-inspired jade clip-path expand + subtle tilt CTA */
+.dito-cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 240ms var(--ease-out);
+}
+
+.dito-cta:active {
+  transform: scale(0.96);
+}
+
+.dito-cta-sweep {
+  position: absolute;
+  inset: 0;
+  background-color: #3dbe8b;
+  clip-path: inset(6px calc(100% - 42px) 6px 6px round 8px);
+  transition: clip-path 340ms var(--ease-out);
+  pointer-events: none;
+}
+
+.dito-cta-arrow {
+  transition: transform 240ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dito-cta:hover {
+    transform: rotate(-2deg) translateY(-1px);
+  }
+
+  .dito-cta:hover .dito-cta-sweep {
+    clip-path: inset(0 0 0 0 round 12px);
+  }
+
+  .dito-cta:hover .dito-cta-arrow {
+    transform: translateX(5px);
+  }
+
+  .dito-cta-jade:hover {
+    transform: rotate(-2deg) translateY(-2px);
+  }
+
+  .dito-cta-jade:hover .dito-cta-arrow {
+    transform: translateX(5px);
+  }
+
+  .dito-card-lift {
+    position: relative;
+    transition: transform 280ms var(--ease-out);
+  }
+
+  .dito-card-lift::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: 0 26px 52px rgba(15, 23, 26, 0.16);
+    opacity: 0;
+    transition: opacity 280ms var(--ease-out);
+    pointer-events: none;
+  }
+
+  .dito-card-lift:hover {
+    transform: translateY(-6px);
+  }
+
+  .dito-card-lift:hover::after {
+    opacity: 1;
+  }
+
+  .dito-img-nudge {
+    transition: transform 320ms var(--ease-out);
+  }
+
+  .group:hover .dito-img-nudge {
+    transform: scale(1.06) rotate(-2.5deg);
+  }
+
+  .dito-float-card {
+    transition: transform 280ms var(--ease-out);
+  }
+
+  .dito-float-card:hover {
+    transform: rotate(0deg) scale(1.06) translateY(-5px);
+  }
+}

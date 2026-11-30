@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T01:55:00Z",
+  "title": "Design System: Dito",
+  "extensions": {
+    "colorMeta": {
+      "jade": {
+        "role": "primary",
+        "displayName": "Studio Jade",
+        "canonical": "oklch(72% 0.14 160)",
+        "tonalRamp": [
+          "oklch(18% 0.04 160)",
+          "oklch(30% 0.07 160)",
+          "oklch(42% 0.10 160)",
+          "oklch(55% 0.13 160)",
+          "oklch(68% 0.14 160)",
+          "oklch(78% 0.12 160)",
+          "oklch(88% 0.07 160)",
+          "oklch(95% 0.03 160)"
+        ]
+      },
+      "ochre": {
+        "role": "secondary",
+        "displayName": "Solar Ochre",
+        "canonical": "oklch(84% 0.147 86)",
+        "tonalRamp": [
+          "oklch(18% 0.04 86)",
+          "oklch(30% 0.07 86)",
+          "oklch(44% 0.10 86)",
+          "oklch(58% 0.13 86)",
+          "oklch(72% 0.15 86)",
+          "oklch(84% 0.147 86)",
+          "oklch(91% 0.09 86)",
+          "oklch(96% 0.04 86)"
+        ]
+      },
+      "coral": {
+        "role": "tertiary",
+        "displayName": "Living Coral",
+        "canonical": "oklch(70% 0.148 32)",
+        "tonalRamp": [
+          "oklch(18% 0.05 32)",
+          "oklch(30% 0.09 32)",
+          "oklch(42% 0.13 32)",
+          "oklch(56% 0.16 32)",
+          "oklch(70% 0.148 32)",
+          "oklch(80% 0.11 32)",
+          "oklch(89% 0.06 32)",
+          "oklch(95% 0.025 32)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm Linen Paper",
+        "canonical": "oklch(95.3% 0.013 82)",
+        "tonalRamp": [
+          "oklch(16% 0.008 82)",
+          "oklch(28% 0.010 82)",
+          "oklch(42% 0.012 82)",
+          "oklch(56% 0.014 82)",
+          "oklch(70% 0.015 82)",
+          "oklch(82% 0.015 82)",
+          "oklch(91% 0.014 82)",
+          "oklch(96% 0.010 82)"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Cotton Sheet",
+        "canonical": "oklch(97.7% 0.008 82)",
+        "tonalRamp": [
+          "oklch(16% 0.006 82)",
+          "oklch(28% 0.008 82)",
+          "oklch(42% 0.009 82)",
+          "oklch(56% 0.010 82)",
+          "oklch(70% 0.010 82)",
+          "oklch(83% 0.010 82)",
+          "oklch(92% 0.009 82)",
+          "oklch(98% 0.006 82)"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Sunlit Card Stock",
+        "canonical": "oklch(99.4% 0.006 85)",
+        "tonalRamp": [
+          "oklch(16% 0.004 85)",
+          "oklch(28% 0.006 85)",
+          "oklch(42% 0.007 85)",
+          "oklch(56% 0.008 85)",
+          "oklch(70% 0.008 85)",
+          "oklch(84% 0.008 85)",
+          "oklch(93% 0.007 85)",
+          "oklch(99% 0.005 85)"
+        ]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Warm Stone",
+        "canonical": "oklch(91.9% 0.017 83)",
+        "tonalRamp": [
+          "oklch(16% 0.009 83)",
+          "oklch(28% 0.012 83)",
+          "oklch(42% 0.015 83)",
+          "oklch(56% 0.017 83)",
+          "oklch(70% 0.018 83)",
+          "oklch(82% 0.018 83)",
+          "oklch(91% 0.017 83)",
+          "oklch(96% 0.011 83)"
+        ]
+      },
+      "dark": {
+        "role": "neutral",
+        "displayName": "Deep Petrol-Ink Surface",
+        "canonical": "oklch(20% 0.014 225)",
+        "tonalRamp": [
+          "oklch(15% 0.011 225)",
+          "oklch(22% 0.015 225)",
+          "oklch(34% 0.017 225)",
+          "oklch(48% 0.018 225)",
+          "oklch(62% 0.017 225)",
+          "oklch(76% 0.014 225)",
+          "oklch(88% 0.010 225)",
+          "oklch(95% 0.006 225)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Petrol Ink",
+        "canonical": "oklch(20% 0.014 225)",
+        "tonalRamp": [
+          "oklch(15% 0.011 225)",
+          "oklch(22% 0.015 225)",
+          "oklch(34% 0.017 225)",
+          "oklch(48% 0.018 225)",
+          "oklch(62% 0.017 225)",
+          "oklch(76% 0.014 225)",
+          "oklch(88% 0.010 225)",
+          "oklch(95% 0.006 225)"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Slate Charcoal",
+        "canonical": "oklch(39% 0.013 222)",
+        "tonalRamp": [
+          "oklch(16% 0.009 222)",
+          "oklch(26% 0.012 222)",
+          "oklch(39% 0.013 222)",
+          "oklch(52% 0.014 222)",
+          "oklch(65% 0.013 222)",
+          "oklch(78% 0.011 222)",
+          "oklch(88% 0.008 222)",
+          "oklch(95% 0.005 222)"
+        ]
+      },
+      "muted-serif": {
+        "role": "neutral",
+        "displayName": "Muted Editorial Stone",
+        "canonical": "oklch(55.6% 0.017 89)",
+        "tonalRamp": [
+          "oklch(16% 0.009 89)",
+          "oklch(28% 0.012 89)",
+          "oklch(42% 0.015 89)",
+          "oklch(55.6% 0.017 89)",
+          "oklch(68% 0.016 89)",
+          "oklch(80% 0.014 89)",
+          "oklch(89% 0.011 89)",
+          "oklch(95% 0.007 89)"
+        ]
+      },
+      "warm-stone": {
+        "role": "neutral",
+        "displayName": "Warm Stone Serif",
+        "canonical": "oklch(63.5% 0.017 89)",
+        "tonalRamp": [
+          "oklch(16% 0.009 89)",
+          "oklch(28% 0.012 89)",
+          "oklch(42% 0.015 89)",
+          "oklch(55% 0.017 89)",
+          "oklch(63.5% 0.017 89)",
+          "oklch(77% 0.015 89)",
+          "oklch(88% 0.011 89)",
+          "oklch(95% 0.007 89)"
+        ]
+      },
+      "on-dark": {
+        "role": "neutral",
+        "displayName": "Cotton on Dark",
+        "canonical": "oklch(97.7% 0.008 82)",
+        "tonalRamp": [
+          "oklch(16% 0.006 82)",
+          "oklch(28% 0.008 82)",
+          "oklch(42% 0.009 82)",
+          "oklch(56% 0.010 82)",
+          "oklch(70% 0.010 82)",
+          "oklch(83% 0.010 82)",
+          "oklch(92% 0.009 82)",
+          "oklch(98% 0.006 82)"
+        ]
+      },
+      "on-dark-muted": {
+        "role": "neutral",
+        "displayName": "Cool Mist on Dark",
+        "canonical": "oklch(72.4% 0.016 216)",
+        "tonalRamp": [
+          "oklch(16% 0.010 216)",
+          "oklch(28% 0.013 216)",
+          "oklch(42% 0.015 216)",
+          "oklch(57% 0.016 216)",
+          "oklch(72.4% 0.016 216)",
+          "oklch(82% 0.013 216)",
+          "oklch(90% 0.009 216)",
+          "oklch(96% 0.005 216)"
+        ]
+      },
+      "border-subtle": {
+        "role": "neutral",
+        "displayName": "Linen Hairline",
+        "canonical": "oklch(87.5% 0.018 84)",
+        "tonalRamp": [
+          "oklch(16% 0.009 84)",
+          "oklch(28% 0.013 84)",
+          "oklch(42% 0.016 84)",
+          "oklch(56% 0.018 84)",
+          "oklch(70% 0.019 84)",
+          "oklch(81% 0.018 84)",
+          "oklch(87.5% 0.018 84)",
+          "oklch(95% 0.011 84)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Naked 3-line hero H1 exclusively."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2 headings paired with inline Instrument Serif breaks."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card headings (Pricing, Showcase, Method) and expanded navigation links."
+      },
+      "editorial-serif": {
+        "displayName": "Editorial Serif",
+        "purpose": "Inline heading breaks, hero subline, pricing audiences, scenario quotes, and student testimonials."
+      },
+      "numeric-display": {
+        "displayName": "Numeric Display",
+        "purpose": "Tabular prices (R$ 600 / R$ 350), method step indices (01–03), and live BRT clock."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Primary editorial paragraphs (52ch–58ch max measure) and plan inclusion lists."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Showcase card descriptions, footer links, availability note, and captions."
+      },
+      "cta": {
+        "displayName": "CTA Label",
+        "purpose": "Uppercase condensed labels inside primary jade and secondary sweep ActionButtons."
+      },
+      "label": {
+        "displayName": "Tag & UI Label",
+        "purpose": "Uppercase condensed topic tags, sample labels, status pills, and nav trigger."
+      }
+    },
+    "shadows": [
+      {
+        "name": "nav-pill",
+        "value": "0 12px 32px rgba(15, 23, 26, 0.10)",
+        "purpose": "Floating centered navigation bar over scrolling sections."
+      },
+      {
+        "name": "cta-jade",
+        "value": "0 10px 24px rgba(15, 23, 26, 0.12)",
+        "purpose": "Primary full-jade WhatsApp ActionButton lift."
+      },
+      {
+        "name": "float-card",
+        "value": "0 14px 30px rgba(15, 23, 26, 0.08)",
+        "purpose": "Ambient shadow beneath desktop hero tilted perimeter cards."
+      },
+      {
+        "name": "stack-card",
+        "value": "0 14px 36px rgba(15, 23, 26, 0.08)",
+        "purpose": "Edge separation on stacking color-coded method cards."
+      },
+      {
+        "name": "pricing-anchor",
+        "value": "0 20px 50px rgba(15, 23, 26, 0.16)",
+        "purpose": "Visual weight beneath the dark Plano Completo flagship card."
+      },
+      {
+        "name": "menu-panel",
+        "value": "0 24px 60px rgba(15, 23, 26, 0.20)",
+        "purpose": "Expanded floating navigation popover over the 30% dark scrim."
+      },
+      {
+        "name": "showcase-center",
+        "value": "0 24px 60px rgba(0, 0, 0, 0.32)",
+        "purpose": "Deep contrast elevation for the cotton-sheet cheat-sheet card in the dark showcase."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Primary physical easing for CTA tilt, sweep clip-path, press scale, card lift, and menu popover."
+      },
+      {
+        "name": "press-feedback",
+        "value": "transform 150ms cubic-bezier(0.23, 1, 0.32, 1) -> scale(0.97)",
+        "purpose": "Immediate tactile compression on active buttons, nav links, and CTAs."
+      },
+      {
+        "name": "cta-tilt-and-arrow",
+        "value": "transform 240ms cubic-bezier(0.23, 1, 0.32, 1) -> rotate(-1.5deg), arrow translateX(3px)",
+        "purpose": "Pointer-fine hover physicality on ActionButton variants."
+      },
+      {
+        "name": "cta-jade-sweep",
+        "value": "clip-path 340ms cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Expands inset jade badge fill across the full secondary button on pointer-fine hover."
+      },
+      {
+        "name": "card-lift",
+        "value": "transform 280ms cubic-bezier(0.23, 1, 0.32, 1) -> translateY(-4px)",
+        "purpose": "Pointer-fine hover elevation on dark showcase cards."
+      },
+      {
+        "name": "nav-popover",
+        "value": "220ms cubic-bezier(0.23, 1, 0.32, 1), scale 0.95->1, y -6px->0 from top center",
+        "purpose": "Crisp dropdown reveal for FloatingNav menu panel."
+      },
+      {
+        "name": "showcase-spring",
+        "value": "stiffness: 120, damping: 26, mass: 0.4 (x: 3.5% -> -3.5%)",
+        "purpose": "Scroll-coupled horizontal card drift and circular jade ring progress in ShowcaseSection."
+      },
+      {
+        "name": "smooth-scroll",
+        "value": "Lenis duration: 1.05, smoothWheel: true (disabled on prefers-reduced-motion: reduce)",
+        "purpose": "Inertial desktop wheel glide over sticky sheet transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Jade CTA Button",
+      "kind": "button",
+      "refersTo": "button-jade",
+      "description": "Primary WhatsApp booking action pairing a full Studio Jade surface with a dark arrow badge and leftward hover tilt.",
+      "html": "<a href=\"#\" class=\"ds-cta-jade\"><span class=\"ds-cta-jade-badge\" aria-hidden=\"true\"><svg class=\"ds-cta-arrow\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\"><path d=\"M5 12H19M19 12L13 6M19 12L13 18\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span>Agendar conversa inicial</span></a>",
+      "css": ".ds-cta-jade { position: relative; display: inline-flex; align-items: center; gap: 0.75rem; border-radius: 12px; overflow: hidden; background: var(--color-jade, #3dbe8b); color: var(--color-ink, #0f171a); padding: 10px 20px 10px 14px; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 17px; font-weight: 700; line-height: 1; text-transform: uppercase; letter-spacing: 0.03em; text-decoration: none; box-shadow: 0 10px 24px rgba(15, 23, 26, 0.12); transition: transform 240ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-cta-jade-badge { display: flex; width: 36px; height: 36px; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 8px; background: var(--color-dark, #0f171a); color: var(--color-jade, #3dbe8b); } .ds-cta-arrow { transition: transform 240ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-cta-jade:hover { transform: rotate(-1.5deg) translateY(-1px); } .ds-cta-jade:hover .ds-cta-arrow { transform: translateX(3px); } .ds-cta-jade:active { transform: scale(0.97); } .ds-cta-jade:focus-visible { outline: 2px solid var(--color-jade, #3dbe8b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Jade-Sweep Secondary Button",
+      "kind": "button",
+      "refersTo": "button-sweep",
+      "description": "Secondary action button whose jade arrow-square fill expands across the full label via clip-path on pointer-fine hover.",
+      "html": "<a href=\"#\" class=\"ds-cta-sweep\"><span class=\"ds-cta-sweep-bg\" aria-hidden=\"true\"></span><span class=\"ds-cta-sweep-icon\" aria-hidden=\"true\"><svg class=\"ds-cta-sweep-arrow\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\"><path d=\"M5 12H19M19 12L13 6M19 12L13 18\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span class=\"ds-cta-sweep-label\">Ver planos e valores</span></a>",
+      "css": ".ds-cta-sweep { position: relative; display: inline-flex; align-items: center; gap: 0.75rem; border-radius: 12px; overflow: hidden; background: rgba(15, 23, 26, 0.04); color: var(--color-ink, #0f171a); padding: 6px 20px 6px 6px; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 17px; font-weight: 700; line-height: 1; text-transform: uppercase; letter-spacing: 0.03em; text-decoration: none; transition: transform 240ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-cta-sweep-bg { position: absolute; inset: 0; background: var(--color-jade, #3dbe8b); clip-path: inset(6px calc(100% - 42px) 6px 6px round 8px); transition: clip-path 340ms cubic-bezier(0.23, 1, 0.32, 1); pointer-events: none; } .ds-cta-sweep-icon { position: relative; z-index: 1; display: flex; width: 36px; height: 36px; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 8px; color: var(--color-ink, #0f171a); } .ds-cta-sweep-label { position: relative; z-index: 1; } .ds-cta-sweep-arrow { transition: transform 240ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-cta-sweep:hover { transform: rotate(-1.5deg); } .ds-cta-sweep:hover .ds-cta-sweep-bg { clip-path: inset(0 0 0 0 round 12px); } .ds-cta-sweep:hover .ds-cta-sweep-arrow { transform: translateX(3px); } .ds-cta-sweep:active { transform: scale(0.97); } .ds-cta-sweep:focus-visible { outline: 2px solid var(--color-jade, #3dbe8b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Floating Pill Navigation",
+      "kind": "nav",
+      "refersTo": "nav-pill",
+      "description": "Centered floating navigation capsule pairing the Speech-Cut D brand lockup with a tactile linen MENU trigger.",
+      "html": "<nav class=\"ds-nav-pill\" aria-label=\"Navegação principal\"><a href=\"#\" class=\"ds-nav-brand\"><svg viewBox=\"0 0 64 64\" width=\"24\" height=\"24\" fill=\"none\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M10 8H33C46.8071 8 56 17.5 56 32C56 46.5 46.8071 56 33 56H10V40.5L25.5 32L10 23.5V8ZM24 21V26.2L35.2 32L24 37.8V43H32.5C39.2 43 43 38.6 43 32C43 25.4 39.2 21 32.5 21H24Z\" fill=\"currentColor\"/></svg><span class=\"ds-nav-wordmark\">dito</span></a><button type=\"button\" class=\"ds-nav-trigger\"><span>Menu</span><svg viewBox=\"0 0 16 16\" width=\"14\" height=\"14\" fill=\"none\" aria-hidden=\"true\"><circle cx=\"4.5\" cy=\"4.5\" r=\"1.75\" fill=\"currentColor\"/><circle cx=\"11.5\" cy=\"4.5\" r=\"1.75\" fill=\"currentColor\"/><circle cx=\"4.5\" cy=\"11.5\" r=\"1.75\" fill=\"currentColor\"/><circle cx=\"11.5\" cy=\"11.5\" r=\"1.75\" fill=\"currentColor\"/></svg></button></nav>",
+      "css": ".ds-nav-pill { display: inline-flex; align-items: center; gap: 12px; border-radius: 14px; background: var(--color-card, #fffdf9); padding: 8px 8px 8px 16px; border: 1px solid rgba(221, 214, 201, 0.7); box-shadow: 0 12px 32px rgba(15, 23, 26, 0.10); } .ds-nav-brand { display: inline-flex; align-items: center; gap: 8px; padding-right: 4px; color: var(--color-ink, #0f171a); text-decoration: none; transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-nav-brand:active { transform: scale(0.97); } .ds-nav-brand:focus-visible { outline: 2px solid var(--color-jade, #3dbe8b); outline-offset: 3px; border-radius: 8px; } .ds-nav-wordmark { font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 22px; font-weight: 700; line-height: 1; letter-spacing: -0.03em; } .ds-nav-trigger { display: inline-flex; align-items: center; gap: 10px; border: none; border-radius: 10px; background: var(--color-paper, #f4efe6); color: var(--color-ink, #0f171a); padding: 10px 16px; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 15px; font-weight: 700; line-height: 1; text-transform: uppercase; letter-spacing: 0.04em; cursor: pointer; transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1), background-color 180ms ease; } .ds-nav-trigger:hover { background: var(--color-stone, #eae4d8); } .ds-nav-trigger:active { transform: scale(0.97); } .ds-nav-trigger:focus-visible { outline: 2px solid var(--color-jade, #3dbe8b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Topic Tag & Recommended Pill",
+      "kind": "chip",
+      "refersTo": "tag-default",
+      "description": "Compact uppercase condensed tags for domain labeling plus the rounded-full jade badge for the flagship pricing tier.",
+      "html": "<div class=\"ds-tag-row\"><span class=\"ds-tag-paper\">Exemplo de material</span><span class=\"ds-tag-jade\">Plano completo</span><span class=\"ds-badge-pill\">Mais escolhido</span></div>",
+      "css": ".ds-tag-row { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; } .ds-tag-paper, .ds-tag-jade, .ds-badge-pill { display: inline-block; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 12px; font-weight: 700; line-height: 1; text-transform: uppercase; color: var(--color-ink, #0f171a); } .ds-tag-paper { border-radius: 6px; background: var(--color-paper, #f4efe6); padding: 5px 10px; letter-spacing: 0.04em; } .ds-tag-jade { border-radius: 6px; background: var(--color-jade, #3dbe8b); padding: 5px 10px; letter-spacing: 0.04em; } .ds-badge-pill { border-radius: 9999px; background: var(--color-jade, #3dbe8b); padding: 6px 14px; letter-spacing: 0.05em; }"
+    },
+    {
+      "name": "Stacking Method Card",
+      "kind": "card",
+      "refersTo": "card-method-jade",
+      "description": "Full-surface triad-colored sticky card pairing a monoline spot illustration and tabular step index with condensed bold copy on petrol ink.",
+      "html": "<article class=\"ds-method-card\"><div class=\"ds-method-media\"><svg viewBox=\"0 0 180 150\" width=\"136\" height=\"114\" fill=\"none\" aria-hidden=\"true\"><rect x=\"24\" y=\"20\" width=\"96\" height=\"108\" rx=\"14\" fill=\"#FFFDF9\" stroke=\"#0F171A\" stroke-width=\"4.5\"/><line x1=\"44\" y1=\"48\" x2=\"98\" y2=\"48\" stroke=\"#0F171A\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><line x1=\"44\" y1=\"68\" x2=\"88\" y2=\"68\" stroke=\"#0F171A\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><line x1=\"44\" y1=\"88\" x2=\"74\" y2=\"88\" stroke=\"#0F171A\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"122\" cy=\"88\" r=\"26\" fill=\"#FFFDF9\" stroke=\"#0F171A\" stroke-width=\"4.5\"/><line x1=\"141\" y1=\"107\" x2=\"158\" y2=\"124\" stroke=\"#0F171A\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg><span class=\"ds-method-num\">01</span></div><div class=\"ds-method-copy\"><h3 class=\"ds-method-title\">Pauta do seu nicho</h3><p class=\"ds-method-body\">Antes do encontro, estudo o vocabulário e o contexto real da sua semana — arquitetura de software, entrevistas técnicas ou a estrutura exata da sua prova.</p></div></article>",
+      "css": ".ds-method-card { display: grid; grid-template-columns: 160px 1fr; align-items: center; gap: 36px; border-radius: 28px; background: var(--color-jade, #3dbe8b); color: var(--color-ink, #0f171a); padding: 40px 44px; box-shadow: 0 14px 36px rgba(15, 23, 26, 0.08); max-width: 680px; } .ds-method-media { display: flex; flex-direction: column; align-items: center; gap: 14px; } .ds-method-num { font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 22px; font-weight: 700; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: rgba(15, 23, 26, 0.8); } .ds-method-title { margin: 0; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 40px; font-weight: 700; line-height: 0.96; letter-spacing: -0.03em; } .ds-method-body { margin: 14px 0 0; font-family: var(--font-sans, 'Hanken Grotesk', sans-serif); font-size: 16px; line-height: 1.6; color: rgba(15, 23, 26, 0.9); }"
+    },
+    {
+      "name": "Flagship Dark Pricing Card",
+      "kind": "card",
+      "refersTo": "card-pricing-dark",
+      "description": "High-contrast petrol-ink pricing anchor with jade recommendation pill, tabular display figure, Instrument Serif audience copy, and jade checklist markers.",
+      "html": "<article class=\"ds-price-dark\"><div class=\"ds-price-head\"><h3 class=\"ds-price-name\">Plano Completo</h3><span class=\"ds-price-badge\">Mais escolhido</span></div><div class=\"ds-price-row\"><span class=\"ds-price-val\">R$ 600</span><span class=\"ds-price-cad\">/mês · sem fidelidade</span></div><p class=\"ds-price-aud\">Para quem tem entrevista, reunião internacional ou prova marcada.</p><ul class=\"ds-price-list\"><li><span class=\"ds-price-plus\">+</span><span>1 sessão individual ao vivo por semana (~1h)</span></li><li><span class=\"ds-price-plus\">+</span><span>Guia visual da aula + cola rápida toda semana</span></li></ul></article>",
+      "css": ".ds-price-dark { border-radius: 24px; background: var(--color-dark, #0f171a); color: var(--color-on-dark, #faf7f2); padding: 36px; box-shadow: 0 20px 50px rgba(15, 23, 26, 0.16); max-width: 440px; } .ds-price-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .ds-price-name { margin: 0; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 36px; font-weight: 700; line-height: 1; letter-spacing: -0.02em; } .ds-price-badge { border-radius: 9999px; background: var(--color-jade, #3dbe8b); color: var(--color-ink, #0f171a); padding: 6px 14px; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; } .ds-price-row { margin-top: 22px; display: flex; align-items: baseline; gap: 10px; } .ds-price-val { font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 64px; font-weight: 700; line-height: 0.9; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-price-cad { font-family: var(--font-sans, 'Hanken Grotesk', sans-serif); font-size: 15px; color: var(--color-on-dark-muted, #9ba8ac); } .ds-price-aud { margin: 18px 0 0; font-family: var(--font-serif, 'Instrument Serif', Georgia, serif); font-size: 25px; line-height: 1.2; color: var(--color-on-dark-muted, #9ba8ac); } .ds-price-list { margin: 24px 0 0; padding: 20px 0 0; list-style: none; border-top: 1px solid rgba(250, 247, 242, 0.12); display: flex; flex-direction: column; gap: 12px; font-family: var(--font-sans, 'Hanken Grotesk', sans-serif); font-size: 15px; line-height: 1.5; } .ds-price-list li { display: flex; align-items: flex-start; gap: 10px; } .ds-price-plus { font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 18px; font-weight: 700; line-height: 1; color: var(--color-jade, #3dbe8b); }"
+    },
+    {
+      "name": "Sample Cheat-Sheet Card",
+      "kind": "card",
+      "refersTo": "card-cheatsheet",
+      "description": "Elevated cotton-sheet centerpiece artifact showing a labeled weekly cheat-sheet snippet with hairline row dividers.",
+      "html": "<article class=\"ds-sheet-card\"><div class=\"ds-sheet-tags\"><span class=\"ds-sheet-tag-paper\">Exemplo de material</span><span class=\"ds-sheet-tag-jade\">Plano completo</span></div><div class=\"ds-sheet-table\"><div class=\"ds-sheet-row ds-sheet-head\">Cola rápida · Discordar em reunião técnica</div><div class=\"ds-sheet-row\"><p class=\"ds-sheet-k\">Evite traduzir literal</p><p class=\"ds-sheet-v\">“I don't agree with this architecture.”</p></div><div class=\"ds-sheet-row\"><p class=\"ds-sheet-k\">Use na call</p><p class=\"ds-sheet-v\">“I see the trade-off here, though latency becomes a risk at scale.”</p></div></div><h3 class=\"ds-sheet-title\">Guia visual + cola rápida semanal</h3></article>",
+      "css": ".ds-sheet-card { display: flex; flex-direction: column; gap: 18px; border-radius: 22px; background: var(--color-sheet, #faf7f2); color: var(--color-ink, #0f171a); padding: 26px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.32); max-width: 380px; transition: transform 280ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-sheet-card:hover { transform: translateY(-4px); } .ds-sheet-tags { display: flex; flex-wrap: wrap; gap: 8px; } .ds-sheet-tag-paper, .ds-sheet-tag-jade { border-radius: 6px; padding: 4px 10px; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--color-ink, #0f171a); } .ds-sheet-tag-paper { background: var(--color-paper, #f4efe6); } .ds-sheet-tag-jade { background: var(--color-jade, #3dbe8b); } .ds-sheet-table { border-top: 1px solid var(--color-border-subtle, #ddd6c9); border-bottom: 1px solid var(--color-border-subtle, #ddd6c9); } .ds-sheet-row { padding: 10px 0; border-top: 1px solid var(--color-border-subtle, #ddd6c9); } .ds-sheet-row:first-child { border-top: none; } .ds-sheet-head { font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; } .ds-sheet-k { margin: 0; font-family: var(--font-sans, 'Hanken Grotesk', sans-serif); font-size: 12px; font-weight: 600; color: var(--color-ink-secondary, #3d4649); } .ds-sheet-v { margin: 3px 0 0; font-family: var(--font-sans, 'Hanken Grotesk', sans-serif); font-size: 14px; font-weight: 500; line-height: 1.38; } .ds-sheet-title { margin: 0; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 30px; font-weight: 700; line-height: 0.98; letter-spacing: -0.02em; }"
+    },
+    {
+      "name": "Live Mentor Clock Card",
+      "kind": "custom",
+      "refersTo": "card-mentor-clock",
+      "description": "Warm stone location and availability card pairing a tabular BRT display readout with an Instrument Serif timezone suffix.",
+      "html": "<div class=\"ds-clock-card\"><div><p class=\"ds-clock-time\">14:30 <span class=\"ds-clock-tz\">BRT</span></p><p class=\"ds-clock-loc\">Cordeiro, RJ · Online para todo o Brasil</p></div><div class=\"ds-clock-foot\"><h3 class=\"ds-clock-title\">Agenda individual</h3><p class=\"ds-clock-desc\">Atendo poucos alunos individuais por vez para manter o preparo semanal em dia.</p></div></div>",
+      "css": ".ds-clock-card { display: flex; flex-direction: column; justify-content: space-between; gap: 28px; border-radius: 24px; background: var(--color-stone, #eae4d8); color: var(--color-ink, #0f171a); padding: 32px; max-width: 360px; } .ds-clock-time { margin: 0; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 60px; font-weight: 700; line-height: 0.9; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; } .ds-clock-tz { font-family: var(--font-serif, 'Instrument Serif', Georgia, serif); font-size: 32px; font-weight: 400; letter-spacing: 0; color: var(--color-muted-serif, #777368); } .ds-clock-loc { margin: 12px 0 0; font-family: var(--font-sans, 'Hanken Grotesk', sans-serif); font-size: 15px; font-weight: 500; } .ds-clock-foot { border-top: 1px solid var(--color-border-subtle, #ddd6c9); padding-top: 20px; } .ds-clock-title { margin: 0; font-family: var(--font-display, 'Archivo Narrow', sans-serif); font-size: 20px; font-weight: 700; letter-spacing: -0.01em; } .ds-clock-desc { margin: 6px 0 0; font-family: var(--font-sans, 'Hanken Grotesk', sans-serif); font-size: 14px; line-height: 1.55; color: var(--color-ink-secondary, #3d4649); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Tactile Desk",
+    "overview": "Dito's visual language behaves like a working mentor's desk laid out in crisp paper stock, annotated cheat sheets, and high-contrast study tabs. Rather than borrowing the stiff dark-academia museum clichés of classical language courses or the red-white-blue franchise tropes of mass English schools, the system stacks warm linen and cotton paper sheets over deep petrol-ink showcase bands and punches through with three vivid study-card colors.\n\nEvery structural transition feels physical: full-width rounded cotton sheets slide up over sticky warm linen and petrol-ink bands, perimeter proof cards lean slightly at rest like pinned notes, and primary actions answer pointer interaction with a slight leftward tilt and jade ink sweep. Typography carries the intellectual rigor of the brand—tight, bold condensed display headlines split mid-phrase by relaxed editorial serif commentary, anchored in clean, readable sans-serif body copy.",
+    "keyCharacteristics": [
+      "Layered tactile paper architecture alternating warm linen (#f4efe6), cotton sheets (#faf7f2), and deep petrol-ink (#0f171a) contrast bands.",
+      "Expressive condensed grotesque (Archivo Narrow) broken inline by Instrument Serif, grounded in Hanken Grotesk.",
+      "High-contrast triad accents (#3dbe8b jade, #f4c653 ochre, #f27d63 coral) always paired with deep petrol-ink (#0f171a) foregrounds.",
+      "Geometric Speech-Cut D brand mark and monoline editorial spot illustrations (#fffdf9 fills, #0f171a round strokes) paired with authentic human portraiture.",
+      "Purposeful, reduced-motion-safe physicality: sticky overlapping sections, pointer-fine hover tilts, jade clip-path CTA sweeps, and tactile active press compression."
+    ],
+    "rules": [
+      {
+        "name": "The Surface-Matched Serif Rule",
+        "body": "Never use Warm Stone (#8e8a7f) for editorial serif accents on light paper, sheet, or stone surfaces. Use Muted Editorial Stone (#777368) on light grounds and reserve #8e8a7f strictly for #0f171a dark surfaces so every inline break holds legible contrast.",
+        "section": "colors"
+      },
+      {
+        "name": "The Triad-on-Ink Rule",
+        "body": "Studio Jade (#3dbe8b), Solar Ochre (#f4c653), and Living Coral (#f27d63) always carry Petrol Ink (#0f171a) text, badges, and strokes—never white or light cotton text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Naked Condensed Break Rule",
+        "body": "Section headings never carry an eyebrow or kicker above them. Visual rhythm comes from entering directly in bold Archivo Narrow and shifting mid-sentence into regular Instrument Serif colored to match the surface.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Precision Rule",
+        "body": "Every live or comparative numeral—prices, step indices, and the live BRT clock—applies font-variant-numeric: tabular-nums so columns stay rock-steady and price readouts never wrap (whitespace-nowrap).",
+        "section": "typography"
+      },
+      {
+        "name": "The Layered-Sheet Ambient Rule",
+        "body": "Separate resting editorial sections with paper color shifts, rounded sheet overlaps, and 1px #ddd6c9 hairlines—reserve ambient shadows strictly for floating chrome, stacking surfaces, hero perimeter cards, and the flagship dark pricing anchor.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do alternate #f4efe6 (paper), #faf7f2 (sheet), and #0f171a (dark) bands with 24px/32px overlapping rounded edges to preserve the tactile stacked-sheet architecture.",
+      "Do break bold condensed Archivo Narrow headings mid-sentence with regular Instrument Serif using #777368 (muted-serif) on light grounds and #8e8a7f (warm-stone) on dark grounds.",
+      "Do pair #3dbe8b, #f4c653, and #f27d63 fills exclusively with #0f171a (ink) text, icons, and monoline strokes.",
+      "Do apply font-variant-numeric: tabular-nums to all prices, step indices, and live clock values.",
+      "Do gate hover tilts, lifts, and clip-path sweeps behind @media (hover: hover) and (pointer: fine) and neutralize all motion transforms under @media (prefers-reduced-motion: reduce).",
+      "Do label any illustrative teaching artifact visibly as an example (EXEMPLO DE MATERIAL) and keep icon chrome strictly to custom inline SVG paths."
+    ],
+    "donts": [
+      "Don't place white or #faf7f2 text on #3dbe8b (jade), #f4c653 (ochre), or #f27d63 (coral) surfaces.",
+      "Don't use #8e8a7f (warm-stone) for serif accents on light paper or cotton sheets—it drops below target light-surface contrast.",
+      "Don't place eyebrows, kickers, or badge pills above section display headings; headings start naked.",
+      "Don't introduce hard offset shadows, US/UK flag clichés, dark-academia gold gradients, emoji icons, or third-party stock icon packs.",
+      "Don't invent lead-capture forms, fake urgency timers, or unverified client logo walls—conversion flows directly into WhatsApp via ActionButton."
+    ]
+  }
+}

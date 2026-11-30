@@ -1,63 +1,86 @@
-import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
-import localFont from "next/font/local";
+import type { Metadata, Viewport } from "next";
+import { Archivo_Narrow, Hanken_Grotesk, Instrument_Serif } from "next/font/google";
+import { MotionProvider } from "@/components/MotionProvider";
+import { PRICING_TIERS, SITE } from "@/lib/content";
 import "./globals.css";
 
-const interSans = Inter({
-  variable: "--font-sans",
+const archivoNarrow = Archivo_Narrow({
   subsets: ["latin"],
+  weight: ["600", "700"],
+  variable: "--font-archivo-narrow",
+  display: "swap",
 });
 
-const playfairDisplay = Playfair_Display({
-  variable: "--font-serif",
+const instrumentSerif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: ["400"],
+  style: ["normal", "italic"],
+  variable: "--font-instrument-serif",
+  display: "swap",
+});
+
+const hankenGrotesk = Hanken_Grotesk({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-});
-
-const montserratArabic = localFont({
-  src: "./fonts/Montserrat-Arabic/Montserrat-Arabic Regular/Montserrat-Arabic Regular.ttf",
-  variable: "--font-script",
-  weight: "400",
-});
-
-const rawgly = localFont({
-  src: "./fonts/RawglyRegular.otf",
-  variable: "--font-rawgly",
-  weight: "400",
+  variable: "--font-hanken-grotesk",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "CODEX | English Strategy & Practice",
-  description: "Treinamento especializado em conversação e estratégia de fluência em Cordeiro/RJ. Consultoria de idioma completa do Básico (A1) ao Avançado (C2).",
-  keywords: ["inglês", "fluência", "curso de inglês Cordeiro RJ", "consultoria de idioma", "business english", "A1 ao C2", "Codex Fluency"],
-  metadataBase: new URL("https://natanvalladao.com.br"),
+  title: "Dito por Natan Valladão — Aulas particulares de inglês sob demanda",
+  description:
+    "Aulas particulares de inglês ao vivo com simulações reais para tech, carreira e provas (FCE e Linguaskill), com guia visual e cola rápida toda semana. Planos a partir de R$ 350/mês.",
+  metadataBase: new URL(SITE.domain),
   openGraph: {
-    title: "CODEX | English Strategy & Practice",
-    description: "Treinamento especializado em conversação e estratégia de fluência em Cordeiro/RJ.",
-    url: "https://natanvalladao.com.br",
-    siteName: "Codex Fluency",
-    images: [
-      {
-        url: "/images/opengraph-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Codex Fluency - English Strategy & Practice"
-      }
-    ],
+    title: "Dito por Natan Valladão — Inglês que acompanha o seu nível",
+    description:
+      "Aulas particulares 1 a 1 com preparo no seu nicho, simulação ao vivo e guia visual + cola rápida toda semana.",
+    url: SITE.domain,
+    siteName: "Dito por Natan Valladão",
     locale: "pt_BR",
     type: "website",
   },
-  manifest: "/manifest.json",
-  twitter: {
-    card: "summary_large_image",
-    title: "CODEX | English Strategy & Practice",
-    description: "Consultoria de idioma completa do Básico ao Avançado.",
-    images: ["/images/opengraph-image.png"],
-  }
 };
 
-export const viewport = {
-  themeColor: "#1a1a1a",
+export const viewport: Viewport = {
+  themeColor: "#F4EFE6",
+};
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Dito — Aulas particulares de inglês por Natan Valladão",
+  url: SITE.domain,
+  areaServed: "BR",
+  availableLanguage: ["pt-BR", "en"],
+  provider: {
+    "@type": "Person",
+    name: "Natan Valladão",
+    email: SITE.email,
+    telephone: SITE.phoneDisplay,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Cordeiro",
+      addressRegion: "RJ",
+      addressCountry: "BR",
+    },
+  },
+  offers: [
+    {
+      "@type": "Offer",
+      name: PRICING_TIERS.completo.name,
+      price: PRICING_TIERS.completo.price,
+      priceCurrency: "BRL",
+      description: PRICING_TIERS.completo.audience,
+    },
+    {
+      "@type": "Offer",
+      name: PRICING_TIERS.essencial.name,
+      price: PRICING_TIERS.essencial.price,
+      priceCurrency: "BRL",
+      description: PRICING_TIERS.essencial.audience,
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -68,37 +91,14 @@ export default function RootLayout({
   return (
     <html
       lang="pt-BR"
-      className={`${interSans.variable} ${playfairDisplay.variable} ${montserratArabic.variable} ${rawgly.variable} h-full antialiased`}
+      className={`${archivoNarrow.variable} ${instrumentSerif.variable} ${hankenGrotesk.variable}`}
     >
-      <head>
-        <link rel="preload" as="video" href="https://res.cloudinary.com/dbe2dazyf/video/upload/q_auto/f_auto/v1776989862/Hero_dtit12.mp4" />
+      <body>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "EducationalOrganization",
-              "name": "Codex Fluency",
-              "url": "https://natanvalladao.com.br",
-              "logo": "https://natanvalladao.com.br/images/opengraph-image.png",
-              "description": "Treinamento especializado em conversação e estratégia de fluência em Cordeiro/RJ.",
-              "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Cordeiro",
-                "addressRegion": "RJ",
-                "addressCountry": "BR"
-              },
-              "contactPoint": {
-                "@type": "ContactPoint",
-                "telephone": "+55-21-98405-5465",
-                "contactType": "customer service"
-              }
-            })
-          }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
-      </head>
-      <body className="font-sans min-h-full flex flex-col bg-[#fdf7f2] text-[#1a1a1a]">
-        {children}
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   );
