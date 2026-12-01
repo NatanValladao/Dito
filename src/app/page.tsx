@@ -30,53 +30,56 @@ export default function HomePage() {
       <FloatingNav />
 
       <main>
-        {/* 1. HERO — Sticky warm linen canvas framed by perimeter artifact cards */}
-        <section
-          id="inicio"
-          aria-labelledby="hero-heading"
-          className="relative lg:sticky lg:top-0 z-0 flex min-h-[100svh] items-center justify-center overflow-hidden bg-paper px-5 pt-28 pb-20 sm:px-10"
-        >
-          {/* Desktop floating perimeter context cards */}
-          <HeroFloatCards cards={HERO_FLOAT_CARDS} />
+        {/* Scope sticky hero to hero/intro/showcase so it unsticks before #metodo and never peeks behind #planos */}
+        <div className="relative">
+          {/* 1. HERO — Sticky warm linen canvas framed by perimeter artifact cards */}
+          <section
+            id="inicio"
+            aria-labelledby="hero-heading"
+            className="relative lg:sticky lg:top-0 z-0 flex min-h-[100svh] items-center justify-center overflow-hidden bg-paper px-5 pt-28 pb-20 sm:px-10"
+          >
+            {/* Desktop floating perimeter context cards */}
+            <HeroFloatCards cards={HERO_FLOAT_CARDS} />
 
-          {/* Centered Hero Thesis & Primary Action (naked H1 — zero eyebrow above heading) */}
-          <HeroTitle />
-        </section>
+            {/* Centered Hero Thesis & Primary Action (naked H1 — zero eyebrow above heading) */}
+            <HeroTitle />
+          </section>
 
-        {/* 2. OVERLAPPING INTRO SHEET — Asymmetric editorial layout */}
-        <SheetSection
-          id="intro"
-          ariaLabelledBy="intro-heading"
-          className="relative z-10 -mt-8 rounded-t-[24px] sm:rounded-t-[32px] rounded-b-[24px] sm:rounded-b-[32px] bg-sheet px-6 py-20 sm:px-14 lg:px-28 lg:py-28 will-change-transform origin-top"
-        >
-          <div className="mx-auto max-w-[1200px]">
-            <Reveal>
-              <h2
-                id="intro-heading"
-                className="max-w-[23ch] font-display text-[clamp(2.85rem,5.2vw,4.6rem)] font-bold leading-[0.94] tracking-[-0.03em] text-ink text-balance"
-              >
-                {INTRO_COPY.headingStart}{" "}
-                <span className="font-serif font-normal text-muted-serif underline decoration-border-subtle decoration-2 underline-offset-[0.14em] tracking-[-0.01em]">
-                  {INTRO_COPY.headingAccent}
-                </span>
-              </h2>
-            </Reveal>
+          {/* 2. OVERLAPPING INTRO SHEET — Asymmetric editorial layout */}
+          <SheetSection
+            id="intro"
+            ariaLabelledBy="intro-heading"
+            className="relative z-10 -mt-8 rounded-t-[24px] sm:rounded-t-[32px] rounded-b-[24px] sm:rounded-b-[32px] bg-sheet px-6 py-20 sm:px-14 lg:px-28 lg:py-28 will-change-transform origin-top"
+          >
+            <div className="mx-auto max-w-[1200px]">
+              <Reveal>
+                <h2
+                  id="intro-heading"
+                  className="max-w-[23ch] font-display text-[clamp(2.85rem,5.2vw,4.6rem)] font-bold leading-[0.94] tracking-[-0.03em] text-ink text-balance"
+                >
+                  {INTRO_COPY.headingStart}{" "}
+                  <span className="font-serif font-normal text-muted-serif underline decoration-border-subtle decoration-2 underline-offset-[0.14em] tracking-[-0.01em]">
+                    {INTRO_COPY.headingAccent}
+                  </span>
+                </h2>
+              </Reveal>
 
-            <Reveal delay={0.09} className="mt-12 lg:mt-16 flex justify-end">
-              <div className="w-full max-w-[540px]">
-                <p className="text-[17px] sm:text-[18px] leading-[1.65] text-ink-secondary">
-                  {INTRO_COPY.body}
-                </p>
-                <div className="mt-7">
-                  <ActionButton href="#planos" label={INTRO_COPY.cta} variant="sweep" />
+              <Reveal delay={0.09} className="mt-12 lg:mt-16 flex justify-end">
+                <div className="w-full max-w-[540px]">
+                  <p className="text-[17px] sm:text-[18px] leading-[1.65] text-ink-secondary">
+                    {INTRO_COPY.body}
+                  </p>
+                  <div className="mt-7">
+                    <ActionButton href="#planos" label={INTRO_COPY.cta} variant="sweep" />
+                  </div>
                 </div>
-              </div>
-            </Reveal>
-          </div>
-        </SheetSection>
+              </Reveal>
+            </div>
+          </SheetSection>
 
-        {/* 3. PINNED DARK PETROL-INK SHOWCASE */}
-        <ShowcaseSection />
+          {/* 3. PINNED DARK PETROL-INK SHOWCASE */}
+          <ShowcaseSection />
+        </div>
 
         {/* 4. 3 COLOR-CODED STACKING METHOD CARDS */}
         <section
